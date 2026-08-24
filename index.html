@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>News App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="main-nav container">
+
+            <!-- Logo -->
+            <a href="#" class="company-logo" onclick="reload()">
+                <img src="./assets/logo.png" alt="News App Logo">
+            </a>
+
+            <!-- Categories -->
+            <div class="nav-links">
+                <ul>
+                    <li class="nav-item" id="india" onclick="onNavItemClick('India')">
+                        India
+                    </li>
+
+                    <li class="nav-item" id="ipl" onclick="onNavItemClick('IPL')">
+                        IPL
+                    </li>
+
+                    <li class="nav-item" id="finance" onclick="onNavItemClick('Finance')">
+                        Finance
+                    </li>
+
+                    <li class="nav-item" id="politics" onclick="onNavItemClick('Politics')">
+                        Politics
+                    </li>
+
+                    <li class="nav-item" id="technology" onclick="onNavItemClick('Technology')">
+                        Technology
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Search -->
+            <div class="search-bar">
+
+                <input
+                    type="text"
+                    id="search-text"
+                    placeholder="Search news..."
+                >
+
+                <button id="search-button">
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <div
+            class="cards-container container"
+            id="cards-container"
+        >
+        </div>
+
+    </main>
+
+
+    <!-- News Card Template -->
+    <template id="template-news-card">
+
+        <div class="card">
+
+            <div class="card-header">
+                <img
+                    id="news-img"
+                    src="https://via.placeholder.com/400x200"
+                    alt="News Image"
+                >
+            </div>
+
+            <div class="card-content">
+
+                <h3 id="news-title">
+                    News Title
+                </h3>
+
+                <h6
+                    class="news-source"
+                    id="news-source"
+                >
+                    Source · Date
+                </h6>
+
+                <p
+                    class="news-desc"
+                    id="news-desc"
+                >
+                    News description will appear here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </template>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
